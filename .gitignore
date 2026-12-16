@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tmp/
+.test-tmp/
+data/generated*/
+*.egg-info/
+build/
+dist/
+pod_outputs/

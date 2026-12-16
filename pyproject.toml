@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tfmsens"
+version = "0.1.0"
+description = "Simulated phased-array FMC imaging (TFM, S-scan) for calibration-transfer studies"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "numba", "pyyaml"]
+
+[project.optional-dependencies]
+torch = ["torch"]
+dev = ["pytest", "hypothesis", "matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["tfmsens*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

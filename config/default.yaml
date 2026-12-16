@@ -1,0 +1,14 @@
+# Physical and acquisition constants, SI units. Loaded by tfmsens.config.load_config().
+c_steel: 5900.0          # steel longitudinal velocity, m/s
+c_water: 1480.0          # water velocity, m/s
+rho_steel: 7850.0        # kg/m^3 (impedance for water-steel reflection)
+rho_water: 1000.0        # kg/m^3
+f0: 5000000.0            # centre frequency, Hz
+n_cycles: 3.0            # toneburst length, cycles (Hann window)
+n_el: 64                 # linear array elements
+pitch: 0.0006            # element pitch, m
+elem_width: 0.00054      # element aperture (0.9 * pitch), m
+fs: 100000000.0          # sampling rate, Hz (>= 50 MHz)
+atten_db_per_m_steel: 20.0   # illustrative steel attenuation at f0, dB/m
+noise_std: 0.0           # additive Gaussian noise std (amplitude units of the simulator)
+seed: 0

@@ -1,0 +1,21 @@
+[flat block] real physics: 11 cases, 1 imaging mode(s), workers=1, wall 2.0 s, 5.39 cases/s
+[convex ref] real physics: 11 cases, 1 imaging mode(s), workers=1, wall 1.9 s, 5.90 cases/s
+[concave ref] real physics: 11 cases, 1 imaging mode(s), workers=1, wall 1.9 s, 5.92 cases/s
+[flat parts] real physics: 1200 cases, 1 imaging mode(s), workers=1, wall 207.0 s, 5.80 cases/s
+[flat noise floor] real physics: 800 cases, 1 imaging mode(s), workers=1, wall 136.8 s, 5.85 cases/s
+[flat] baseline: noise 30%: a90/95=0.768 mm, FC 0.0%, noise 200%: a90/95=0.810 mm, FC 0.0%, noise 500%: a90/95=0.779 mm, FC 0.0%, noise 800%: a90/95=0.720 mm, FC 6.0%
+[convex parts] real physics: 1200 cases, 2 imaging mode(s), workers=1, wall 328.1 s, 3.66 cases/s
+[convex noise floor] real physics: 800 cases, 2 imaging mode(s), workers=1, wall 218.2 s, 3.67 cases/s
+/Users/haroonayaz/Desktop/projects/Claudia's Playground/projects/tfm-sensitivity/tfmsens/pod/stats.py:138: RuntimeWarning: overflow encountered in exp
+  return {"method": "logistic", "a90": float(np.exp(g)), "a90_95": float(np.exp(g + Z95 * se)),
+[convex] flat_naive: noise 30%: a90/95=inf mm, FC 0.0%, noise 200%: a90/95=inf mm, FC 0.0%, noise 500%: a90/95=inf mm, FC 0.0%, noise 800%: a90/95=inf mm, FC 0.0%
+[convex] flat_adaptive: noise 30%: a90/95=0.889 mm, FC 0.0%, noise 200%: a90/95=0.954 mm, FC 0.0%, noise 500%: a90/95=0.943 mm, FC 0.0%, noise 800%: a90/95=0.847 mm, FC 6.5%
+[convex] adaptive_geomthr: noise 30%: a90/95=0.768 mm, FC 0.0%, noise 200%: a90/95=0.793 mm, FC 0.0%, noise 500%: a90/95=0.753 mm, FC 0.5%, noise 800%: a90/95=0.660 mm, FC 18.5%
+[concave parts] real physics: 1200 cases, 2 imaging mode(s), workers=1, wall 327.7 s, 3.66 cases/s
+[concave noise floor] real physics: 800 cases, 2 imaging mode(s), workers=1, wall 218.4 s, 3.66 cases/s
+/Users/haroonayaz/Desktop/projects/Claudia's Playground/projects/tfm-sensitivity/tfmsens/pod/stats.py:93: RuntimeWarning: overflow encountered in exp
+  return {"a90": float(np.exp(g)), "a90_95": float(np.exp(g + Z95 * se)), "se_ln_a90": se}
+[concave] flat_naive: noise 30%: a90/95=2622916531180251136.000 mm, FC 0.0%, noise 200%: a90/95=inf mm, FC 0.0%, noise 500%: a90/95=inf mm, FC 0.0%, noise 800%: a90/95=1046091182438435746135332596974116202776416390479745374175960449199414506726448603864435401713483647731055009178929876923208803773870284291907714851358400174661645526078648899439741338764134512181279888076912294264220986543964160.000 mm, FC 3.5%
+[concave] flat_adaptive: noise 30%: a90/95=0.732 mm, FC 0.0%, noise 200%: a90/95=0.742 mm, FC 0.0%, noise 500%: a90/95=0.698 mm, FC 0.0%, noise 800%: a90/95=0.643 mm, FC 5.0%
+[concave] adaptive_geomthr: noise 30%: a90/95=0.767 mm, FC 0.0%, noise 200%: a90/95=0.806 mm, FC 0.0%, noise 500%: a90/95=0.780 mm, FC 0.0%, noise 800%: a90/95=0.730 mm, FC 2.0%
+total wall 1443.8 s

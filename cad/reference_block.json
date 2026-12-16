@@ -1,0 +1,21 @@
+{
+  "name": "tfm-sensitivity flat reference block",
+  "units": "m",
+  "material": "steel, isotropic, c_L = 5900 m/s (simulated)",
+  "thickness": 0.060,
+  "front_surface": "flat, z = 0 at the array plane (contact) or z = water_path (immersion)",
+  "notes": "Side-drilled holes modelled as point scatterers at x = 0. Depth is measured below the front surface.",
+  "holes": [
+    {"id": "A-10", "set": "A", "role": "cal",   "diameter": 0.0015, "depth": 0.010, "x": 0.0},
+    {"id": "A-20", "set": "A", "role": "cal",   "diameter": 0.0015, "depth": 0.020, "x": 0.0},
+    {"id": "A-30", "set": "A", "role": "cal",   "diameter": 0.0015, "depth": 0.030, "x": 0.0},
+    {"id": "A-40", "set": "A", "role": "cal",   "diameter": 0.0015, "depth": 0.040, "x": 0.0},
+    {"id": "A-15", "set": "A", "role": "check", "diameter": 0.0015, "depth": 0.015, "x": 0.0},
+    {"id": "A-25", "set": "A", "role": "check", "diameter": 0.0015, "depth": 0.025, "x": 0.0},
+    {"id": "A-35", "set": "A", "role": "check", "diameter": 0.0015, "depth": 0.035, "x": 0.0},
+    {"id": "B-10", "set": "B", "role": "cal",   "diameter": 0.0008, "depth": 0.010, "x": 0.0},
+    {"id": "B-20", "set": "B", "role": "cal",   "diameter": 0.0008, "depth": 0.020, "x": 0.0},
+    {"id": "B-30", "set": "B", "role": "cal",   "diameter": 0.0008, "depth": 0.030, "x": 0.0},
+    {"id": "B-40", "set": "B", "role": "cal",   "diameter": 0.0008, "depth": 0.040, "x": 0.0}
+  ]
+}

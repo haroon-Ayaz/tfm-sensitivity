@@ -1,0 +1,8 @@
+[flat block] real physics: 11 cases, 1 imaging mode(s), workers=1, wall 1.9 s, 5.79 cases/s
+flatness (dB spread): {'A_cal': 0.0, 'A_check': 0.343, 'B_cal': 0.0, 'A_all': 0.343}
+[flat POD] real physics: 1600 cases, 1 imaging mode(s), workers=1, wall 172.0 s, 9.30 cases/s
+[flat noise floor] real physics: 1600 cases, 1 imaging mode(s), workers=1, wall 166.8 s, 9.59 cases/s
+noise 30% ref: a90=0.764 mm  a90/95=0.766 mm  (n=400, cens_lo=0, converged=True, false calls=0.0% of 400 blanks)
+noise 200% ref: a90=0.793 mm  a90/95=0.800 mm  (n=400, cens_lo=1, converged=True, false calls=0.0% of 400 blanks)
+noise 500% ref: a90=0.747 mm  a90/95=0.760 mm  (n=400, cens_lo=50, converged=True, false calls=0.0% of 400 blanks)
+noise 800% ref: a90=0.698 mm  a90/95=0.719 mm  (n=400, cens_lo=118, converged=True, false calls=6.2% of 400 blanks)

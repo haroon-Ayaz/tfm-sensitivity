@@ -1,0 +1,21 @@
+/Users/haroonayaz/Desktop/projects/Claudia's Playground/projects/tfm-sensitivity/tfmsens/pod/stats.py:138: RuntimeWarning: overflow encountered in exp
+  return {"method": "logistic", "a90": float(np.exp(g)), "a90_95": float(np.exp(g + Z95 * se)),
+/Users/haroonayaz/Desktop/projects/Claudia's Playground/projects/tfm-sensitivity/tfmsens/pod/stats.py:93: RuntimeWarning: overflow encountered in exp
+  return {"a90": float(np.exp(g)), "a90_95": float(np.exp(g + Z95 * se)), "se_ln_a90": se}
+[flat block] real physics: 11 cases, 1 imaging mode(s), workers=1, wall 4.1 s, 2.70 cases/s
+[convex ref] real physics: 11 cases, 1 imaging mode(s), workers=1, wall 4.2 s, 2.61 cases/s
+[concave ref] real physics: 11 cases, 1 imaging mode(s), workers=1, wall 4.0 s, 2.78 cases/s
+[flat parts] real physics: 1200 cases, 1 imaging mode(s), workers=1, wall 460.7 s, 2.60 cases/s
+[flat noise floor] real physics: 800 cases, 1 imaging mode(s), workers=1, wall 306.1 s, 2.61 cases/s
+[flat] baseline: noise 30%: a90/95=0.768 mm, FC 0.0%, noise 200%: a90/95=0.810 mm, FC 0.0%, noise 500%: a90/95=0.779 mm, FC 0.0%, noise 800%: a90/95=0.720 mm, FC 6.0%
+[convex parts] real physics: 1200 cases, 2 imaging mode(s), workers=1, wall 624.0 s, 1.92 cases/s
+[convex noise floor] real physics: 800 cases, 2 imaging mode(s), workers=1, wall 356.8 s, 2.24 cases/s
+[convex] flat_naive: noise 30%: a90/95=inf mm, FC 0.0%, noise 200%: a90/95=inf mm, FC 0.0%, noise 500%: a90/95=inf mm, FC 0.0%, noise 800%: a90/95=inf mm, FC 0.0%
+[convex] flat_adaptive: noise 30%: a90/95=4.947 mm, FC 0.0%, noise 200%: a90/95=1128.055 mm, FC 0.0%, noise 500%: a90/95=921143601274336051200.000 mm, FC 0.0%, noise 800%: a90/95=6143954053095890429583327028040647505148543342758387235462943080448.000 mm, FC 4.5%
+[convex] adaptive_geomthr: noise 30%: a90/95=4.022 mm, FC 0.0%, noise 200%: a90/95=11812.704 mm, FC 0.0%, noise 500%: a90/95=1816554.168 mm, FC 0.0%, noise 800%: a90/95=4194727937683.759 mm, FC 19.5%
+[concave parts] real physics: 1200 cases, 2 imaging mode(s), workers=1, wall 545.0 s, 2.20 cases/s
+[concave noise floor] real physics: 800 cases, 2 imaging mode(s), workers=1, wall 361.4 s, 2.21 cases/s
+[concave] flat_naive: noise 30%: a90/95=2622916531180251136.000 mm, FC 0.0%, noise 200%: a90/95=inf mm, FC 0.0%, noise 500%: a90/95=inf mm, FC 0.0%, noise 800%: a90/95=1046091182438435746135332596974116202776416390479745374175960449199414506726448603864435401713483647731055009178929876923208803773870284291907714851358400174661645526078648899439741338764134512181279888076912294264220986543964160.000 mm, FC 3.5%
+[concave] flat_adaptive: noise 30%: a90/95=57.162 mm, FC 0.0%, noise 200%: a90/95=inf mm, FC 0.0%, noise 500%: a90/95=11036872443.363 mm, FC 0.0%, noise 800%: a90/95=32543301061580278078067167978002690297138668273289918414848.000 mm, FC 5.5%
+[concave] adaptive_geomthr: noise 30%: a90/95=84.674 mm, FC 0.0%, noise 200%: a90/95=inf mm, FC 0.0%, noise 500%: a90/95=inf mm, FC 0.0%, noise 800%: a90/95=603569051243881166732152777860518275692723144550941367715200894253577568172385668367411756446972669444530121347696665447421132047998095064240557562944012909008562631451729225187400646754928362800623296072962642242632981121329952173964310501995932302637943389124461810764233098395648.000 mm, FC 3.0%
+total wall 2668.5 s
